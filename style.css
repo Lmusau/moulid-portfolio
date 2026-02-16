@@ -1,0 +1,298 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #080813; /* Deep dark blue/black */
+  color: white;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+header {
+  padding: 20px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.logo span {
+  color: #ff0055;
+}
+
+nav ul li {
+  display: inline-block;
+  list-style: none;
+  margin: 10px 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.active {
+  color: #c32aff;
+}
+
+/* Main Section */
+.home {
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  padding: 0 10%;
+  gap: 50px;
+}
+
+/* Social Icons Sidebar */
+.social-icons {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.social-icons a {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #ff0055;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  background: linear-gradient(45deg, #ff0055, #00dbde);
+}
+
+/* Text Content */
+.content h3 {
+  font-size: 32px;
+}
+.content h1 {
+  font-size: 56px;
+  margin: 10px 0;
+}
+.content p {
+  font-size: 16px;
+  color: #ccc;
+  line-height: 1.6;
+  max-width: 500px;
+}
+
+.contact-brief {
+  margin: 20px 0;
+  font-size: 14px;
+  color: #00dbde;
+}
+
+/* Buttons */
+.btn {
+  padding: 12px 35px;
+  background: linear-gradient(45deg, #ff0055, #00dbde);
+  border: none;
+  border-radius: 25px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+/* Image with Gradient Circle */
+.image-box {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle-gradient {
+  width: 350px;
+  height: 350px;
+  padding: 10px;
+  background: linear-gradient(45deg, #ff0055, #00dbde);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle-gradient img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #080813;
+}
+/* Section General Styling */
+section {
+  padding: 100px 10%;
+}
+
+.heading {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 50px;
+}
+
+.heading span {
+  color: #00dbde;
+}
+
+/* About Section */
+.about {
+  background: #0c0c1d;
+}
+.info-list p {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+/* Services Grid */
+.services-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.service-box {
+  background: #15152a;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  transition: 0.4s ease;
+  border: 1px solid transparent;
+}
+
+.service-box:hover {
+  border-color: #ff0055;
+  transform: translateY(-10px);
+}
+
+.service-box i {
+  font-size: 40px;
+  color: #ff0055;
+  margin-bottom: 15px;
+}
+
+/* Contact Form */
+.contact form {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.input-group {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.contact input,
+.contact textarea {
+  width: 100%;
+  padding: 15px;
+  background: #15152a;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 16px;
+}
+
+.contact textarea {
+  margin-top: 20px;
+  resize: none;
+}
+
+.contact .btn {
+  width: 100%;
+  cursor: pointer;
+}
+/* --- Responsive Media Queries --- */
+
+@media (max-width: 991px) {
+  header {
+    padding: 20px 5%;
+  }
+  section {
+    padding: 50px 5%;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Stack the Home Section vertically */
+  .home {
+    flex-direction: column-reverse;
+    text-align: center;
+    height: auto;
+    padding-top: 100px;
+    gap: 30px;
+  }
+
+  .social-icons {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .content h1 {
+    font-size: 40px;
+  }
+  .content p {
+    margin: 0 auto;
+  }
+
+  .circle-gradient {
+    width: 280px;
+    height: 280px;
+  }
+
+  /* Navigation Menu Toggle */
+  nav ul {
+    position: fixed;
+    top: 0;
+    right: -100%; /* Hidden by default */
+    width: 70%;
+    height: 100vh;
+    background: #0c0c1d;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: 0.5s;
+    z-index: 1000;
+  }
+
+  nav ul.active {
+    right: 0; /* Slide in when active */
+  }
+
+  nav ul li {
+    margin: 20px 0;
+  }
+
+  /* Contact Form - Stack inputs */
+  .input-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  /* Hamburger Icon */
+  .menu-icon {
+    display: block;
+    font-size: 28px;
+    cursor: pointer;
+    z-index: 1001;
+  }
+}

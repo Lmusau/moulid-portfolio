@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abdisalam moulid | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <nav>
+          <div class="logo">Portfolio<span>.</span></div>
+          <ul id="nav-menu">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <div class="menu-icon" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+          </div>
+        </nav>
+      </nav>
+    </header>
+
+    <section class="home">
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+
+      <div class="content">
+        <h3>Hi, I'm <span>Abdisalam moulid</span></h3>
+        <h1>Frontend Developer</h1>
+        <p>
+          a results-driven Frontend Developer dedicated to crafting sleek,
+          responsive, and user-friendly digital experiences. By blending clean
+          code with intuitive design, I turn complex ideas into functional,
+          high-performance websites that look great on any screen.
+        </p>
+
+        <div class="contact-brief">
+          <p><strong>Email:</strong> abdisalammoulid@gmail.com</p>
+          <p><strong>Phone:</strong> +254 740367111</p>
+        </div>
+
+        <button class="btn" onclick="showMessage()">Hire Me</button>
+      </div>
+
+      <div class="image-box">
+        <div class="circle-gradient">
+          <img src="./assets/IMG-20260216-WA0008.jpg" alt="abdisalam moulid" />
+        </div>
+      </div>
+    </section>
+    <section id="about" class="about">
+      <div class="about-content">
+        <h2>About <span>Me</span></h2>
+        <p>
+          I am a passionate Frontend Developer with a keen eye for detail and a
+          love for creating interactive, modern web experiences. With 3+ years
+          of experience, I specialize in turning complex problems into simple,
+          beautiful designs.
+        </p>
+        <div class="info-list">
+          <p><strong>Name:</strong> Abdisalam Moulid</p>
+          <p><strong>Phone:</strong> +254 740367111</p>
+          <p><strong>Email:</strong> abdisalammoulid@gmail.com</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services">
+      <h2 class="heading">Our <span>Services</span></h2>
+      <div class="services-container">
+        <div class="service-box">
+          <i class="fas fa-code"></i>
+          <h3>Web Development</h3>
+          <p>
+            Building responsive and high-performance websites using the latest
+            technologies.
+          </p>
+        </div>
+        <div class="service-box">
+          <i class="fas fa-paint-brush"></i>
+          <h3>UI/UX Design</h3>
+          <p>
+            Creating intuitive user interfaces and engaging user experiences.
+          </p>
+        </div>
+        <div class="service-box">
+          <i class="fas fa-mobile-alt"></i>
+          <h3>App Design</h3>
+          <p>
+            Designing modern mobile applications for both iOS and Android
+            platforms.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2 class="heading">Contact <span>Me</span></h2>
+      <form id="contactForm">
+        <div class="input-group">
+          <input type="text" id="userName" placeholder="Full Name" required />
+          <input
+            type="email"
+            id="userEmail"
+            placeholder="Email Address"
+            required
+          />
+        </div>
+        <textarea
+          id="userMessage"
+          cols="30"
+          rows="10"
+          placeholder="Your Message"
+          required
+        ></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
